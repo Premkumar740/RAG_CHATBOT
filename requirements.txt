@@ -1,0 +1,28 @@
+# Core Framework
+streamlit>=1.28.0
+
+# LangChain Components
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-text-splitters>=0.0.1
+
+# Embeddings & Vector Store
+sentence-transformers>=2.3.0
+faiss-cpu>=1.7.4
+
+# Transformers & ML
+transformers>=4.35.0
+torch>=2.0.0
+accelerate>=0.24.0
+
+# Document Processing
+python-docx>=1.1.0
+PyPDF2>=3.0.0
+
+# Additional Dependencies
+huggingface-hub>=0.19.0
+tokenizers>=0.15.0
+safetensors>=0.4.0
+
+# NumPy - use pre-built binary
+numpy==2.3.3
